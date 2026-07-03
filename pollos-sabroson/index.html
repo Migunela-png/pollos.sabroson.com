@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pollos Sabrosón — Pollo a la Brasa y Broaster</title>
+<meta name="description" content="Pollos Sabrosón: el mejor pollo a la brasa y pollo broaster. Haz tu pedido en línea, elige tu tamaño favorito y paga fácil con QR.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- =========================================================
+     HEADER
+     ========================================================= -->
+<header class="header">
+  <div class="contenedor header__barra">
+    <a href="#inicio" class="marca" data-vista-link="inicio">
+      <span class="marca__logo">PS</span>
+      <span class="marca__texto">POLLOS <span>SABROSÓN</span>
+        <span class="marca__slogan">A LA BRASA Y BROASTER</span>
+      </span>
+    </a>
+
+    <nav class="nav-principal" aria-label="Navegación principal">
+      <a href="#inicio" data-vista-link="inicio" class="activo">Inicio</a>
+      <a href="#productos" data-vista-link="productos">Productos</a>
+      <a href="#pedidos" data-vista-link="pedidos">Pedidos</a>
+      <a href="#ubicacion" data-vista-link="ubicacion">Ubicación</a>
+    </nav>
+
+    <div class="header__acciones">
+      <button class="icono-boton" id="btn-login" title="Ingresar / Mi cuenta" aria-label="Ingresar o ver mi cuenta">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+      </button>
+      <button class="icono-boton" id="btn-abrir-carrito" title="Ver carrito" aria-label="Ver carrito de compras">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.5 2.5h2l2.7 12.9a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6l1.2-6.4H6"></path></svg>
+        <span class="carrito-contador oculto" id="contador-carrito">0</span>
+      </button>
+      <button class="btn-menu-movil" id="btn-menu-movil" aria-label="Abrir menú" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav class="nav-movil" id="nav-movil" aria-label="Navegación móvil">
+    <a href="#inicio" data-vista-link="inicio" class="activo">Inicio</a>
+    <a href="#productos" data-vista-link="productos">Productos</a>
+    <a href="#pedidos" data-vista-link="pedidos">Pedidos</a>
+    <a href="#ubicacion" data-vista-link="ubicacion">Ubicación</a>
+    <a href="#login" data-vista-link="login">Ingresar</a>
+  </nav>
+</header>
+
+<main id="contenido-principal">
+
+<!-- =========================================================
+     VISTA: INICIO
+     ========================================================= -->
+<section class="vista activa" id="vista-inicio" data-vista="inicio">
+
+  <div class="hero">
+    <div class="contenedor hero__contenido">
+      <div>
+        <h1 class="hero__titulo">POLLO QUE SE <em>SABOREA</em>,<br>NO SE OLVIDA</h1>
+        <p class="hero__texto">En Pollos Sabrosón preparamos pollo a la brasa y pollo broaster todos los días, a fuego lento y con la sazón de siempre. Pide en línea y recíbelo caliente en tu puerta.</p>
+        <div class="hero__acciones">
+          <a href="#productos" data-vista-link="productos" class="btn btn-primario">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.5 2.5h2l2.7 12.9a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6l1.2-6.4H6"></path></svg>
+            Ver el menú
+          </a>
+          <a href="#ubicacion" data-vista-link="ubicacion" class="btn btn-secundario">Cómo llegar</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat"><b>+15</b><span>años de sazón</span></div>
+          <div class="hero__stat"><b>30 min</b><span>entrega promedio</span></div>
+          <div class="hero__stat"><b>4.9 ★</b><span>calificación clientes</span></div>
+        </div>
+      </div>
+      <div class="hero__imagen">
+        <img src="https://placehold.co/700x700/D62828/FFF8ED?text=POLLO+A+LA+BRASA" alt="Pollo a la brasa dorado recién salido del horno">
+        <div class="hero__insignia"><span class="llama">🔥</span> A la brasa, al carbón</div>
+      </div>
+    </div>
+    <svg class="divisor-llama" viewBox="0 0 1200 60" preserveAspectRatio="none">
+      <path d="M0 60 L0 30 Q30 5 60 30 T120 30 T180 30 T240 30 T300 30 T360 30 T420 30 T480 30 T540 30 T600 30 T660 30 T720 30 T780 30 T840 30 T900 30 T960 30 T1020 30 T1080 30 T1140 30 T1200 30 L1200 60 Z" fill="var(--crema)"></path>
+    </svg>
+  </div>
+
+  <section class="seccion seccion--crema">
+    <div class="contenedor">
+      <div class="seccion__cabecera">
+        <span class="eyebrow">Nuestras categorías</span>
+        <h2 class="seccion__titulo">Elige tu estilo favorito</h2>
+        <p class="seccion__texto">Dos formas de disfrutar el mejor pollo de la ciudad, en el tamaño que se ajuste a tu hambre.</p>
+      </div>
+      <div class="grid-categorias">
+        <article class="tarjeta-categoria">
+          <img src="https://placehold.co/700x520/A31E1E/FFF8ED?text=POLLO+A+LA+BRASA" alt="Pollo a la brasa entero con papas y ensalada">
+          <div class="tarjeta-categoria__capa">
+            <h3>Pollo a la Brasa</h3>
+            <p>Dorado al carbón, jugoso por dentro. Disponible Económico, Cuarto y Entero.</p>
+            <a href="#productos" data-vista-link="productos" data-categoria="brasa" class="btn btn-primario btn-chico">Ver precios</a>
+          </div>
+        </article>
+        <article class="tarjeta-categoria">
+          <img src="https://placehold.co/700x520/F77F00/FFF8ED?text=POLLO+BROASTER" alt="Pollo broaster crocante con papas fritas">
+          <div class="tarjeta-categoria__capa">
+            <h3>Pollo Broaster</h3>
+            <p>Crocante por fuera, tierno por dentro. Económico, Cuarto, Medio y Entero.</p>
+            <a href="#productos" data-vista-link="productos" data-categoria="broaster" class="btn btn-primario btn-chico">Ver precios</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--suave">
+    <div class="contenedor">
+      <div class="seccion__cabecera">
+        <span class="eyebrow">Por qué elegirnos</span>
+        <h2 class="seccion__titulo">Sabor que se nota en cada presa</h2>
+      </div>
+      <div class="grid-ventajas">
+        <div class="tarjeta-ventaja">
+          <div class="icono-ventaja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg></div>
+          <h3>Cocción al carbón</h3>
+          <p>Horneado lento y parrilla al carbón para un sabor ahumado inconfundible.</p>
+        </div>
+        <div class="tarjeta-ventaja">
+          <div class="icono-ventaja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><path d="M16 8h4l3 3v5h-7V8z"></path><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg></div>
+          <h3>Entrega rápida</h3>
+          <p>Llevamos tu pedido calientito a tu domicilio en tiempo récord.</p>
+        </div>
+        <div class="tarjeta-ventaja">
+          <div class="icono-ventaja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M2 9h20"></path><circle cx="7" cy="14" r="1"></circle></svg></div>
+          <h3>Pago con QR</h3>
+          <p>Paga fácil y seguro escaneando el código QR al finalizar tu pedido.</p>
+        </div>
+        <div class="tarjeta-ventaja">
+          <div class="icono-ventaja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.6 4.3L18.4 21 12 16.8 5.6 21l1.9-7.7L2 9h7z"></path></svg></div>
+          <h3>Ingredientes frescos</h3>
+          <p>Seleccionamos el pollo y los insumos frescos cada día.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--crema">
+    <div class="contenedor">
+      <div class="cta-final">
+        <h2>¿Se te antojó un pollito?</h2>
+        <p>Arma tu pedido en menos de 2 minutos y elige entre recojo o delivery.</p>
+        <a href="#productos" data-vista-link="productos" class="btn btn-secundario">Hacer mi pedido ahora</a>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- =========================================================
+     VISTA: PRODUCTOS
+     ========================================================= -->
+<section class="vista" id="vista-productos" data-vista="productos">
+  <div class="encabezado-pagina">
+    <div class="contenedor">
+      <span class="eyebrow" style="background:rgba(255,255,255,0.15); color:#fff; border-color:transparent;">Nuestro menú</span>
+      <h1>Productos</h1>
+      <p>Elige entre Pollo a la Brasa o Pollo Broaster, y el tamaño que más se ajuste a tu hambre. Todos los precios incluyen guarniciones.</p>
+    </div>
+  </div>
+
+  <div class="contenedor">
+    <div class="tabs-categoria" role="tablist">
+      <button class="tab-categoria activo" data-tab="brasa" role="tab" aria-selected="true"><span class="em">🔥</span> Pollo a la Brasa</button>
+      <button class="tab-categoria" data-tab="broaster" role="tab" aria-selected="false"><span class="em">🍗</span> Pollo Broaster</button>
+    </div>
+
+    <!-- PANEL: POLLO A LA BRASA -->
+    <div class="panel-categoria activo" id="panel-brasa">
+      <div class="franja-categoria">
+        <h2>Pollo a la Brasa</h2>
+        <span>Cocido al carbón · incluye papas y ensalada</span>
+      </div>
+      <div class="grid-productos" id="grid-brasa"></div>
+    </div>
+
+    <!-- PANEL: POLLO BROASTER -->
+    <div class="panel-categoria" id="panel-broaster">
+      <div class="franja-categoria">
+        <h2>Pollo Broaster</h2>
+        <span>Crocante y dorado · incluye papas fritas</span>
+      </div>
+      <div class="grid-productos" id="grid-broaster"></div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     VISTA: PEDIDOS (carrito + checkout + pago QR)
+     ========================================================= -->
+<section class="vista" id="vista-pedidos" data-vista="pedidos">
+  <div class="encabezado-pagina">
+    <div class="contenedor">
+      <span class="eyebrow" style="background:rgba(255,255,255,0.15); color:#fff; border-color:transparent;">Tu pedido</span>
+      <h1>Pedidos</h1>
+      <p>Revisa tu carrito, completa tus datos de entrega y paga fácilmente con QR.</p>
+    </div>
+  </div>
+
+  <div class="contenedor">
+    <div class="pasos-pedido">
+      <div class="paso-pedido activo" data-paso="carrito"><span class="num">1</span> Carrito</div>
+      <div class="paso-pedido" data-paso="datos"><span class="num">2</span> Datos de entrega</div>
+      <div class="paso-pedido" data-paso="pago"><span class="num">3</span> Pago QR</div>
+      <div class="paso-pedido" data-paso="listo"><span class="num">4</span> Confirmación</div>
+    </div>
+
+    <!-- PASO 1: CARRITO -->
+    <div class="vista-pedido activa" id="paso-carrito">
+      <div class="layout-pedido">
+        <div class="panel">
+          <h2>Tu carrito</h2>
+          <div id="lista-carrito"></div>
+        </div>
+        <div class="panel">
+          <h2>Resumen</h2>
+          <div class="resumen-total" id="resumen-carrito"></div>
+          <button class="btn btn-primario btn-bloque" id="btn-ir-a-datos" style="margin-top:18px;" disabled>Continuar con mi pedido</button>
+          <a href="#productos" data-vista-link="productos" class="btn btn-secundario btn-bloque" style="margin-top:12px;">Seguir viendo el menú</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PASO 2: DATOS (FORMULARIO CON VALIDACIONES) -->
+    <div class="vista-pedido" id="paso-datos">
+      <div class="layout-pedido">
+        <div class="panel">
+          <h2>Datos de entrega</h2>
+          <form id="form-pedido" novalidate>
+            <div class="opciones-entrega">
+              <label class="opcion-entrega">
+                <input type="radio" name="tipo-entrega" value="delivery" checked>
+                <strong>Delivery</strong>
+                <p>Lo llevamos a tu domicilio</p>
+              </label>
+              <label class="opcion-entrega">
+                <input type="radio" name="tipo-entrega" value="recojo">
+                <strong>Recojo en local</strong>
+                <p>Pasas a recogerlo tú mismo</p>
+              </label>
+            </div>
+
+            <div class="campo-fila">
+              <div class="campo">
+                <label for="campo-nombre">Nombre completo</label>
+                <input type="text" id="campo-nombre" name="nombre" placeholder="Ej. Ana Pérez" autocomplete="name">
+                <span class="mensaje-error">Escribe tu nombre y apellido (mínimo 3 letras).</span>
+              </div>
+              <div class="campo">
+                <label for="campo-telefono">Celular / WhatsApp</label>
+                <input type="tel" id="campo-telefono" name="telefono" placeholder="Ej. 70012345" autocomplete="tel">
+                <span class="mensaje-error">Ingresa un número válido de 7 a 8 dígitos.</span>
+              </div>
+            </div>
+
+            <div class="campo" id="campo-direccion-cont">
+              <label for="campo-direccion">Dirección de entrega</label>
+              <input type="text" id="campo-direccion" name="direccion" placeholder="Calle/Av., número, zona, referencia">
+              <span class="mensaje-error">Indica una dirección con al menos 8 caracteres.</span>
+            </div>
+
+            <div class="campo">
+              <label for="campo-correo">Correo electrónico (opcional)</label>
+              <input type="email" id="campo-correo" name="correo" placeholder="tucorreo@ejemplo.com" autocomplete="email">
+              <span class="mensaje-error">El formato del correo no es válido.</span>
+            </div>
+
+            <div class="campo">
+              <label for="campo-notas">Notas del pedido (opcional)</label>
+              <textarea id="campo-notas" name="notas" placeholder="Ej. sin ají, tocar timbre 2 veces..."></textarea>
+            </div>
+
+            <div class="check-fila">
+              <input type="checkbox" id="campo-terminos">
+              <label for="campo-terminos">Acepto los términos y confirmo que mis datos son correctos.</label>
+            </div>
+            <span class="mensaje-error" id="error-terminos" style="display:none;">Debes aceptar los términos para continuar.</span>
+
+            <div style="display:flex; gap:12px; margin-top:10px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-secundario" id="btn-volver-carrito" style="flex:1;">Volver al carrito</button>
+              <button type="submit" class="btn btn-primario" style="flex:2;">Ir a pagar</button>
+            </div>
+          </form>
+        </div>
+        <div class="panel">
+          <h2>Resumen</h2>
+          <div class="resumen-total" id="resumen-datos"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PASO 3: PAGO QR -->
+    <div class="vista-pedido" id="paso-pago">
+      <div class="layout-pedido">
+        <div class="panel">
+          <h2>Escanea y paga con QR</h2>
+          <div class="bloque-qr">
+            <img src="https://placehold.co/300x300/2B2118/FFF8ED?text=QR+DE+PAGO" alt="Código QR para realizar el pago del pedido">
+            <p>Monto a pagar</p>
+            <div class="monto" id="monto-qr">Bs 0.00</div>
+            <div class="codigo-pedido" id="codigo-pedido-qr">PEDIDO #000000</div>
+            <div class="aviso-info">
+              <span>ℹ️</span>
+              <span>Escanea el QR desde tu app bancaria o billetera móvil. Una vez confirmado el pago, presiona el botón "Ya pagué" para notificar a nuestro equipo.</span>
+            </div>
+          </div>
+          <div style="display:flex; gap:12px; margin-top:20px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-secundario" id="btn-volver-datos" style="flex:1;">Volver</button>
+            <button type="button" class="btn btn-primario" id="btn-confirmar-pago" style="flex:2;">Ya pagué</button>
+          </div>
+        </div>
+        <div class="panel">
+          <h2>Resumen</h2>
+          <div class="resumen-total" id="resumen-pago"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PASO 4: CONFIRMACIÓN -->
+    <div class="vista-pedido" id="paso-listo">
+      <div class="panel confirmacion" style="max-width:560px; margin:0 auto;">
+        <div class="circulo-ok">✓</div>
+        <h2>¡Pedido recibido!</h2>
+        <p>Estamos verificando tu pago. Te avisaremos por WhatsApp apenas tu pollito esté en camino. Código de pedido: <strong id="codigo-pedido-final">#000000</strong></p>
+        <a href="#inicio" data-vista-link="inicio" class="btn btn-primario" style="margin-top:24px;">Volver al inicio</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     VISTA: UBICACIÓN
+     ========================================================= -->
+<section class="vista" id="vista-ubicacion" data-vista="ubicacion">
+  <div class="encabezado-pagina">
+    <div class="contenedor">
+      <span class="eyebrow" style="background:rgba(255,255,255,0.15); color:#fff; border-color:transparent;">Visítanos</span>
+      <h1>Ubicación</h1>
+      <p>Encuéntranos fácilmente o pide delivery a tu domicilio.</p>
+    </div>
+  </div>
+
+  <div class="contenedor seccion" style="padding-top:44px;">
+    <div class="grid-ubicacion">
+      <div class="tarjeta-info-local">
+        <div class="fila-info">
+          <div class="icono-ventaja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
+          <div>
+            <h3>Dirección</h3>
+            <p>Av. Cristo Redentor #450, entre 3er y 4to anillo, Santa Cruz de la Sierra, Bolivia</p>
+          </div>
+        </div>
+        <div class="fila-info">
+          <div class="icono-ventaja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div>
+          <div>
+            <h3>Horario de atención</h3>
+            <table class="horario-tabla">
+              <tr><td>Lunes a viernes</td><td>11:00 – 22:00</td></tr>
+              <tr><td>Sábado y domingo</td><td>11:00 – 23:00</td></tr>
+            </table>
+          </div>
+        </div>
+        <div class="fila-info">
+          <div class="icono-ventaja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></div>
+          <div>
+            <h3>Teléfono / WhatsApp</h3>
+            <p>+591 700 12345</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mapa-envoltorio">
+        <iframe src="https://www.google.com/maps?q=Santa+Cruz+de+la+Sierra,+Bolivia&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de ubicación de Pollos Sabrosón" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     VISTA: LOGIN (cliente / administrador)
+     ========================================================= -->
+<section class="vista" id="vista-login" data-vista="login">
+  <div class="encabezado-pagina" style="padding-bottom:110px;">
+    <div class="contenedor">
+      <span class="eyebrow" style="background:rgba(255,255,255,0.15); color:#fff; border-color:transparent;">Mi cuenta</span>
+      <h1>Ingresar</h1>
+      <p>Inicia sesión como cliente para seguir tus pedidos, o ingresa como administrador si trabajas en Pollos Sabrosón.</p>
+    </div>
+  </div>
+
+  <div class="contenedor" style="margin-top:-80px; padding-bottom:80px;">
+    <div class="envoltorio-login">
+      <div class="tabs-login" role="tablist">
+        <button class="tab-login activo" data-tab-login="cliente" role="tab" aria-selected="true">Cliente</button>
+        <button class="tab-login" data-tab-login="admin" role="tab" aria-selected="false">Administrador</button>
+      </div>
+
+      <!-- LOGIN CLIENTE -->
+      <div class="contenido-login activo" id="login-cliente">
+        <h2>Bienvenido de nuevo</h2>
+        <p>Ingresa con tu cuenta para ver el estado de tus pedidos.</p>
+        <form id="form-login-cliente" novalidate>
+          <div class="campo">
+            <label for="cliente-correo">Correo electrónico</label>
+            <input type="email" id="cliente-correo" name="correo" placeholder="tucorreo@ejemplo.com" autocomplete="email">
+            <span class="mensaje-error">Ingresa un correo electrónico válido.</span>
+          </div>
+          <div class="campo">
+            <label for="cliente-clave">Contraseña</label>
+            <input type="password" id="cliente-clave" name="clave" placeholder="••••••••" autocomplete="current-password">
+            <span class="mensaje-error">La contraseña debe tener al menos 6 caracteres.</span>
+          </div>
+          <button type="submit" class="btn btn-primario btn-bloque">Iniciar sesión</button>
+        </form>
+        <p class="enlace-secundario">¿Aún no tienes cuenta? <a href="#" id="link-crear-cuenta">Regístrate aquí</a></p>
+      </div>
+
+      <!-- REGISTRO CLIENTE -->
+      <div class="contenido-login" id="registro-cliente">
+        <h2>Crea tu cuenta</h2>
+        <p>Regístrate para agilizar tus próximos pedidos.</p>
+        <form id="form-registro-cliente" novalidate>
+          <div class="campo">
+            <label for="registro-nombre">Nombre completo</label>
+            <input type="text" id="registro-nombre" name="nombre" placeholder="Ej. Ana Pérez">
+            <span class="mensaje-error">Escribe tu nombre y apellido (mínimo 3 letras).</span>
+          </div>
+          <div class="campo">
+            <label for="registro-correo">Correo electrónico</label>
+            <input type="email" id="registro-correo" name="correo" placeholder="tucorreo@ejemplo.com">
+            <span class="mensaje-error">Ingresa un correo electrónico válido.</span>
+          </div>
+          <div class="campo">
+            <label for="registro-telefono">Celular</label>
+            <input type="tel" id="registro-telefono" name="telefono" placeholder="Ej. 70012345">
+            <span class="mensaje-error">Ingresa un número válido de 7 a 8 dígitos.</span>
+          </div>
+          <div class="campo">
+            <label for="registro-clave">Contraseña</label>
+            <input type="password" id="registro-clave" name="clave" placeholder="Mínimo 6 caracteres">
+            <span class="mensaje-error">La contraseña debe tener al menos 6 caracteres.</span>
+          </div>
+          <button type="submit" class="btn btn-primario btn-bloque">Crear cuenta</button>
+        </form>
+        <p class="enlace-secundario">¿Ya tienes cuenta? <a href="#" id="link-ir-login">Inicia sesión</a></p>
+      </div>
+
+      <!-- LOGIN ADMINISTRADOR -->
+      <div class="contenido-login" id="login-admin">
+        <div class="aviso-admin">
+          <span>🔒</span>
+          <span>Acceso exclusivo para personal autorizado de Pollos Sabrosón. Todo intento de ingreso queda registrado.</span>
+        </div>
+        <h2>Panel administrativo</h2>
+        <p>Ingresa tus credenciales de administrador.</p>
+        <form id="form-login-admin" novalidate>
+          <div class="campo">
+            <label for="admin-usuario">Usuario</label>
+            <input type="text" id="admin-usuario" name="usuario" placeholder="usuario.admin" autocomplete="username">
+            <span class="mensaje-error">Ingresa tu usuario de administrador.</span>
+          </div>
+          <div class="campo">
+            <label for="admin-clave">Contraseña</label>
+            <input type="password" id="admin-clave" name="clave" placeholder="••••••••" autocomplete="current-password">
+            <span class="mensaje-error">La contraseña debe tener al menos 6 caracteres.</span>
+          </div>
+          <button type="submit" class="btn btn-oscuro btn-bloque">Ingresar al panel</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer class="footer">
+  <div class="contenedor footer__grid">
+    <div>
+      <div class="footer__marca">
+        <span class="marca__logo">PS</span>
+        <span class="marca__texto">POLLOS <span>SABROSÓN</span></span>
+      </div>
+      <p class="footer__desc">El sabor a la brasa y broaster que conquista a toda la familia. Hecho con fuego, tiempo y buena sazón, todos los días.</p>
+      <div class="redes-sociales">
+        <a href="https://wa.me/59170012345" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.14c-.24.68-1.39 1.32-1.92 1.4-.49.08-1.11.11-1.79-.11-.41-.13-.94-.3-1.62-.6-2.85-1.23-4.71-4.09-4.85-4.28-.14-.19-1.16-1.54-1.16-2.94s.72-2.09.98-2.37c.26-.28.56-.35.75-.35h.53c.17 0 .4-.03.62.47.24.55.8 1.93.87 2.07.07.14.11.3.02.49-.09.19-.14.3-.27.46-.14.16-.29.36-.42.48-.14.13-.28.28-.12.55.16.28.72 1.19 1.55 1.92 1.06.94 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.16-.19.68-.79.87-1.06.19-.28.37-.23.62-.14.26.09 1.63.77 1.91.91.28.14.46.21.53.33.07.12.07.68-.17 1.36z"></path></svg>
+        </a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"></path></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07c-1.28.06-2.15.26-2.91.56a5.9 5.9 0 0 0-2.13 1.39A5.9 5.9 0 0 0 .62 4.15c-.3.76-.5 1.63-.56 2.91C0 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.28.26 2.15.56 2.91.31.79.72 1.46 1.39 2.13.67.67 1.34 1.08 2.13 1.39.76.3 1.63.5 2.91.56C8.33 24 8.74 24 12 24s3.67-.01 4.95-.07c1.28-.06 2.15-.26 2.91-.56a5.9 5.9 0 0 0 2.13-1.39 5.9 5.9 0 0 0 1.39-2.13c.3-.76.5-1.63.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.28-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.39-2.13A5.9 5.9 0 0 0 19.86.63c-.76-.3-1.63-.5-2.91-.56C15.67.01 15.26 0 12 0z"></path><path d="M12 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zm0 10.16A4 4 0 1 1 16 12a4 4 0 0 1-4 4zm6.41-10.4a1.44 1.44 0 1 1-1.44-1.44 1.44 1.44 0 0 1 1.44 1.44z"></path></svg>
+        </a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82s.51.5 0 0A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.14 0 .28.01.42.03V9.68a5.86 5.86 0 1 0 5.86 5.86V9.7a7.4 7.4 0 0 0 4.33 1.4V8.11a4.26 4.26 0 0 1-3.87-2.29z"></path></svg>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h4>NAVEGACIÓN</h4>
+      <ul>
+        <li><a href="#inicio" data-vista-link="inicio">Inicio</a></li>
+        <li><a href="#productos" data-vista-link="productos">Productos</a></li>
+        <li><a href="#pedidos" data-vista-link="pedidos">Pedidos</a></li>
+        <li><a href="#ubicacion" data-vista-link="ubicacion">Ubicación</a></li>
+        <li><a href="#login" data-vista-link="login">Ingresar</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>CATEGORÍAS</h4>
+      <ul>
+        <li><a href="#productos" data-vista-link="productos" data-categoria="brasa">Pollo a la Brasa</a></li>
+        <li><a href="#productos" data-vista-link="productos" data-categoria="broaster">Pollo Broaster</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>CONTÁCTANOS</h4>
+      <div class="footer__contacto-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        <span>WhatsApp: +591 700 12345</span>
+      </div>
+      <div class="footer__contacto-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        <span>Av. Cristo Redentor #450, Santa Cruz de la Sierra</span>
+      </div>
+      <div class="footer__contacto-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+        <span>Todos los días, 11:00 – 23:00</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="contenedor footer__base">
+    <span>© <span id="anio-actual"></span> Pollos Sabrosón. Todos los derechos reservados.</span>
+    <span>Hecho con 🔥 en Santa Cruz de la Sierra, Bolivia</span>
+  </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a href="https://wa.me/59170012345" target="_blank" rel="noopener" class="whatsapp-flotante" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.14c-.24.68-1.39 1.32-1.92 1.4-.49.08-1.11.11-1.79-.11-.41-.13-.94-.3-1.62-.6-2.85-1.23-4.71-4.09-4.85-4.28-.14-.19-1.16-1.54-1.16-2.94s.72-2.09.98-2.37c.26-.28.56-.35.75-.35h.53c.17 0 .4-.03.62.47.24.55.8 1.93.87 2.07.07.14.11.3.02.49-.09.19-.14.3-.27.46-.14.16-.29.36-.42.48-.14.13-.28.28-.12.55.16.28.72 1.19 1.55 1.92 1.06.94 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.16-.19.68-.79.87-1.06.19-.28.37-.23.62-.14.26.09 1.63.77 1.91.91.28.14.46.21.53.33.07.12.07.68-.17 1.36z"></path></svg>
+</a>
+
+<!-- Mini carrito lateral -->
+<div class="panel-carrito-overlay" id="overlay-carrito"></div>
+<aside class="panel-carrito" id="panel-carrito">
+  <div class="panel-carrito__cabecera">
+    <h3>Mi carrito</h3>
+    <button class="panel-carrito__cerrar" id="btn-cerrar-carrito" aria-label="Cerrar carrito">✕</button>
+  </div>
+  <div class="panel-carrito__cuerpo" id="mini-carrito-cuerpo"></div>
+  <div class="panel-carrito__pie">
+    <div class="resumen-total" id="mini-carrito-resumen"></div>
+    <button class="btn btn-primario btn-bloque" id="btn-ver-pedido" style="margin-top:14px;">Ir a pagar</button>
+  </div>
+</aside>
+
+<!-- Toast -->
+<div class="toast" id="toast"><span class="em">✓</span><span id="toast-texto">Producto agregado</span></div>
+
+<script src="js/carrito.js"></script>
+<script src="js/productos.js"></script>
+<script src="js/pedidos.js"></script>
+<script src="js/login.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
